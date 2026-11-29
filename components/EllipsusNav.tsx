@@ -350,7 +350,16 @@ export default function EllipsusNav({
                 </div>
               ) : null}
             </div>
-
+            <a
+            href="https://clair-lab-workshop.pages.dev/"
+            className="lx-nav-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-no-auto-translate
+            onClick={closeMenus}
+          >
+            CLAIR Lab
+          </a>
             <Link href="/contact" className="lx-nav-link" onClick={closeMenus}>
               Contact
             </Link>
@@ -510,6 +519,16 @@ export default function EllipsusNav({
               </div>
             ) : null}
           </div>
+          <a
+            href="https://clair-lab-workshop.pages.dev/"
+            className="lx-mobile-plain-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-no-auto-translate
+            onClick={closeAll}
+          >
+            CLAIR Lab
+          </a>
 
           <Link href="/contact" className="lx-mobile-plain-link" onClick={closeAll}>
             Contact
